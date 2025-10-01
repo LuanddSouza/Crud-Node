@@ -1,0 +1,27 @@
+POST http://localhost:3232/videos
+Content-Type: application/json
+
+{
+    "title":"Video 01",
+    "description":"Primeiro video",
+    "duration": 180
+}
+
+###
+
+GET http://localhost:3232/videos?search=node
+
+###
+
+PUT  http://localhost:3232/videos/e54990fb-73d6-4189-87b9-a3dfa263f028
+Content-Type: application/json
+
+{
+    "title":"Video Editado",
+    "description":"Primeiro video",
+    "duration": 280
+}
+
+###
+
+DELETE  http://localhost:3232/videos/e54990fb-73d6-4189-87b9-a3dfa263f028
