@@ -22,7 +22,7 @@ server.get('/videos', (request) => {
     const search = request.query.search
 
     
-    const videos = database.list()
+    const videos = database.list(search)
 
     return videos
 })
